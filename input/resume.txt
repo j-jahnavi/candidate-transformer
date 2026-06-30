@@ -1,0 +1,12 @@
+John Doe
+
+Software Engineer
+
+Skills:
+Java, Spring Boot, AWS
+
+Education:
+B.Tech Computer Science
+
+Experience:
+Google - Software Engineer

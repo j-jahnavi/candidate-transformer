@@ -1,0 +1,20 @@
+{
+  "emails" : [ "john@gmail.com" ],
+  "phones" : [ "+919876543210" ],
+  "headline" : null,
+  "skills" : [ "Java", "Spring Boot", "AWS" ],
+  "experience" : null,
+  "education" : null,
+  "provenance" : [ {
+    "field" : "fullName",
+    "source" : "resume.txt",
+    "method" : "resume parser"
+  }, {
+    "field" : "emails",
+    "source" : "recruiter.csv",
+    "method" : "csv parser"
+  } ],
+  "candidate_id" : null,
+  "full_name" : "John Doe",
+  "overall_confidence" : 1.0
+}
